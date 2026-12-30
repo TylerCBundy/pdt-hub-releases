@@ -1,22 +1,22 @@
 {
   "_note": "Rolodex format (2026-07-17): apps v0.2.46+ rotate through `banners` on a rotateSeconds schedule (14400 = 4h — Tyler: consistent presence, not an annoyance; dismissing hides only until the next slot). Top-level id/message/linkText/url = LEGACY single-banner shape for older apps — keep it mirroring the strongest promo. Rules: only code DTJ, only codeWorks firms, never invent a promo, url = affiliateUrl, unique id per promotion. NEVER write 'no current sale' — if a promo can't be verified, the fallback line is just '<Firm> — code DTJ works anytime.' (asserting absence was wrong 5-for-7 on 2026-07-19).",
-  "id": "fundednext-47off-all-2026-12-01",
-  "message": "FundedNext Futures — save up to 47% on Flex, Rapid & Direct challenges — use code DTJ.",
+  "id": "apex-2027evals-2026-12-28",
+  "message": "Apex Trader Funding — all evals $20.27, any size 25K-300K, no activation fee, ends Dec 30 noon ET — use code DTJ.",
   "linkText": "Grab the deal",
-  "url": "https://fundednext.com/?fpr=tyler49",
+  "url": "https://apextraderfunding.com/member/aff/go/tbundy3688",
   "rotateSeconds": 14400,
   "banners": [
     {
-      "id": "apex-fallback-2026-12-29",
+      "id": "apex-2027evals-2026-12-28",
       "firm": "Apex Trader Funding",
-      "message": "Apex Trader Funding — code DTJ works anytime.",
+      "message": "Apex Trader Funding — all evals $20.27, any size 25K-300K, no activation fee, ends Dec 30 noon ET — use code DTJ.",
       "linkText": "Grab the deal",
       "url": "https://apextraderfunding.com/member/aff/go/tbundy3688"
     },
     {
-      "id": "tpt-fallback-2026-12-27",
+      "id": "tpt-40off-nofee-2026-12-30",
       "firm": "Take Profit Trader",
-      "message": "Take Profit Trader — code DTJ works anytime.",
+      "message": "Take Profit Trader — 40% off + no activation fee on any plan — use code DTJ.",
       "linkText": "Grab the deal",
       "url": "https://takeprofittrader.com/?referralCode=DTJ"
     },
